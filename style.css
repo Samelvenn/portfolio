@@ -203,3 +203,9 @@ button.tag.actif {
   text-decoration: none;
 }
 .lien-projet:hover { text-decoration: underline; }
+
+.img-veille {
+    max-width: 100%; 
+    height: auto;    
+    display: block;  
+}
